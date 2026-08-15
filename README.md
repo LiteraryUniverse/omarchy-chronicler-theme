@@ -26,5 +26,5 @@ Rounded corners, flowing animations, deep shadows that suggest depth on the page
 ## Installation
 
 ```bash
-omarchy-theme-install https://github.com/StorytellerCZ/Literary-Universe/omarchy-themes/chronicler
+omarchy theme install https://github.com/LiteraryUniverse/omarchy-chronicler-theme
 ```
