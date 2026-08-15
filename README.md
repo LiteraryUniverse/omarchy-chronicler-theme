@@ -10,7 +10,7 @@ wet, the vine border still being drawn.
 
 ## Color Philosophy
 
-- **Background**: Deep forest parchment — aged field notebook
+- **Background**: Aged vellum — the open field notebook, sun-warmed
 - **Foreground**: Iron gall ink — the naturalist's hand
 - **Primary accent**: LU magenta (`#A12577`) — carmine pigment, the rare flourish
 - **Secondary accent**: Forest green (`#4A7C59`) — botanical illustration, vine borders

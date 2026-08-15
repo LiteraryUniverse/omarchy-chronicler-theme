@@ -1,38 +1,38 @@
 # Chronicler — colors.toml (Omarchy Quattro schema)
-# Art Nouveau: aged vellum, iron gall ink, amber gold, forest green, carmine
+# Art Nouveau: aged vellum, iron gall ink, burnished copper, forest green, carmine
 
-mode = "dark"
+mode = "light"
 
-accent = "#C9A84C"
-selection = "#3A3218"
-muted = "#7E7248"
+accent = "#B87333"
+selection = "#E2D5AE"
+muted = "#7A6E45"
 
-background = "#1E1A0E"
-dark_background = "#171408"
-darker_background = "#100E06"
-lighter_background = "#2C2614"
+background = "#F3EBD3"
+dark_background = "#E8DDBC"
+darker_background = "#DCCFA6"
+lighter_background = "#EDE3C6"
 
-foreground = "#F0E6C0"
-dark_foreground = "#9A8A60"
-light_foreground = "#D4C898"
-bright_foreground = "#F0E6C0"
+foreground = "#2E2814"
+dark_foreground = "#8A7C50"
+light_foreground = "#4E4426"
+bright_foreground = "#211C0C"
 
-red = "#C0503A"
-yellow = "#C9A84C"
-orange = "#C07A3A"
-green = "#4A7C59"
-cyan = "#7A6040"
-blue = "#4A6E8A"
+red = "#B0452F"
+yellow = "#A67C2E"
+orange = "#A6642E"
+green = "#3E6B48"
+cyan = "#6B4E71"
+blue = "#3A5E7A"
 magenta = "#A12577"
-brown = "#7A6030"
+brown = "#6B5230"
 
-bright_red = "#D4604A"
-bright_yellow = "#E0B85A"
-bright_green = "#5A9A6E"
-bright_cyan = "#9A8050"
-bright_blue = "#5A8AAA"
-bright_magenta = "#C03A8A"
+bright_red = "#B0452F"
+bright_yellow = "#A67C2E"
+bright_green = "#3E6B48"
+bright_cyan = "#6B4E71"
+bright_blue = "#3A5E7A"
+bright_magenta = "#A12577"
 
-# Terminal text selection: LU magenta with vellum text (was dark-on-magenta, illegible)
+# Terminal text selection: LU carmine with vellum text
 selection_background = "#A12577"
-selection_foreground = "#F0E6C0"
+selection_foreground = "#F3EBD3"
