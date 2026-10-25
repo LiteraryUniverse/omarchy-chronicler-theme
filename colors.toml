@@ -5,6 +5,9 @@
 mode = "light"
 
 accent = "#B87333"
+# Forest green vine borders (README: "botanical illustration, vine borders")
+hyprland_active_border = "#4A7C59"
+hyprland_inactive_border = "rgba(7E724880)"
 selection = "#C9B87C"
 muted = "#5E5228"
 
