@@ -12,8 +12,8 @@ wet, the vine border still being drawn.
 
 - **Background**: Aged vellum — the open field notebook, sun-warmed
 - **Foreground**: Iron gall ink — the naturalist's hand
-- **Primary accent**: LU magenta (`#A12577`) — carmine pigment, the rare flourish
-- **Secondary accent**: Forest green (`#4A7C59`) — botanical illustration, vine borders
+- **Primary accent**: Forest green (`#38603F`, borders `#4A7C59`) — botanical illustration, vine borders
+- **Secondary accent**: LU magenta (`#A12577`) — carmine pigment, the rare flourish
 - **Tertiary accent**: Burnished copper (`#B87333`) — the illuminator's metallic ink
 - **Quaternary accent**: Violet-brown (`#6B4E71`) — the shadow in the vine
 - **Error / warning**: Ochre red — a correction in the margin
