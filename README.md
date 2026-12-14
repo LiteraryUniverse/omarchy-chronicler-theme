@@ -29,15 +29,22 @@ Rounded corners, flowing animations, deep shadows that suggest depth on the page
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-chronicler-theme
 ```
 
+## The Lost Kingdom
+
+[![The Lost Kingdom wallpaper](backgrounds/00-the-lost-kingdom.jpg)](backgrounds/intros/00-the-lost-kingdom.mp4)
+
+Lunea Unariel opens a forgotten volume and brings a lost kingdom back into view. Stars flicker above the castle and catch the gold of her clasp.
+[Watch the intro](backgrounds/intros/00-the-lost-kingdom.mp4).
+
+This is the first wallpaper on a fresh install. If Omarchy remembers another
+background, press `SUPER+CTRL+SPACE` and choose `00-the-lost-kingdom.jpg`.
+
 ## Art Nouveau · Iris and Emerald
 
 [![Iris and Emerald wallpaper](backgrounds/01-iris-and-emerald.jpg)](backgrounds/intros/01-iris-and-emerald.mp4)
 
 Light travels along the stained-glass veins of a dragonfly’s wings. The curling iris leaves draw the eye back to the river.
 [Watch the intro](backgrounds/intros/01-iris-and-emerald.mp4).
-
-This is the first wallpaper on a fresh install. If Omarchy remembers another
-background, press `SUPER+CTRL+SPACE` and choose `01-iris-and-emerald.jpg`.
 
 ## Field Journal
 
@@ -46,7 +53,7 @@ background, press `SUPER+CTRL+SPACE` and choose `01-iris-and-emerald.jpg`.
 Sunlight travels across the valley and catches the river between the irises. [Watch the intro](backgrounds/intros/field-journal.mp4).
 
 With Chronicler active, press `SUPER+CTRL+SPACE` and choose `field-journal.jpg`.
-Omarchy remembers the selection. Both scenes and the LU designs (bg1 (all five sizes), bg3, bg5)
+Omarchy remembers the selection. All three scenes and the LU designs (bg1 (all five sizes), bg3, bg5)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
