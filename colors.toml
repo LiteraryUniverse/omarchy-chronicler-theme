@@ -40,3 +40,6 @@ bright_magenta = "#A12577"
 # Terminal text selection: LU carmine with vellum text
 selection_background = "#A12577"
 selection_foreground = "#F3EBD3"
+
+# Carmine details on forest green Papercraft icons.
+icon_mark = "#A12577"
