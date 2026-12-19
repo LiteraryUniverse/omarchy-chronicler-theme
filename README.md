@@ -46,6 +46,13 @@ background, press `SUPER+CTRL+SPACE` and choose `00-the-lost-kingdom.jpg`.
 Light travels along the stained-glass veins of a dragonfly’s wings. The curling iris leaves draw the eye back to the river.
 [Watch the intro](backgrounds/intros/01-iris-and-emerald.mp4).
 
+## Valley at Dawn
+
+[![Valley at Dawn wallpaper](backgrounds/valley-at-dawn.jpg)](backgrounds/intros/valley-at-dawn.mp4)
+
+A traveler follows the sunlit path between towers of books. The first light of day reaches the far hills.
+[Watch the intro](backgrounds/intros/valley-at-dawn.mp4).
+
 ## Field Journal
 
 [![Field Journal wallpaper](backgrounds/field-journal.jpg)](backgrounds/intros/field-journal.mp4)
@@ -53,7 +60,7 @@ Light travels along the stained-glass veins of a dragonfly’s wings. The curlin
 Sunlight travels across the valley and catches the river between the irises. [Watch the intro](backgrounds/intros/field-journal.mp4).
 
 With Chronicler active, press `SUPER+CTRL+SPACE` and choose `field-journal.jpg`.
-Omarchy remembers the selection. All three scenes and the LU designs (bg1 (all five sizes), bg3, bg5)
+Omarchy remembers the selection. All four scenes and the LU designs (bg1 (all five sizes), bg3, bg5)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
