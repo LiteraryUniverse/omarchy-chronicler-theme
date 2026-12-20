@@ -29,6 +29,15 @@ Rounded corners, flowing animations, deep shadows that suggest depth on the page
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-chronicler-theme
 ```
 
+## Matching cursors
+
+This theme includes [static](cursors/LU-Chronicler-static.tar.gz) and
+[animated](cursors/LU-Chronicler-animated.tar.gz) Hyprcursor and Xcursor packs.
+For automatic switching with the active Omarchy theme, use the
+[LU cursor installer](https://github.com/LiteraryUniverse/lu-omarchy#optional-cursors).
+For manual installation, extract one pack into `~/.local/share/icons`
+and select `LU-Chronicler` in your cursor settings.
+
 ## The Lost Kingdom
 
 [![The Lost Kingdom wallpaper](backgrounds/00-the-lost-kingdom.jpg)](backgrounds/intros/00-the-lost-kingdom.mp4)
